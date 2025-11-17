@@ -13,7 +13,7 @@ export default function TabLayout() {
     <Tabs
       screenOptions={{
         tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
-        headerShown: false,
+        headerShown: true,
         tabBarButton: HapticTab,
       }}>
       <Tabs.Screen
@@ -21,6 +21,34 @@ export default function TabLayout() {
         options={{
           title: 'Home',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="bai1"
+        options={{
+          title: 'Bài 1',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="pencil.circle.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="bai2"
+        options={{
+          title: 'Bài 2',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="hand.tap.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="bai3"
+        options={{
+          title: 'Bài 3',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="cloud.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="bai4"
+        options={{
+          title: 'Bài 4',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="list.bullet" color={color} />,
         }}
       />
       <Tabs.Screen
